@@ -85,7 +85,7 @@ HEYY LOVEEE! TRYNA BE GOOD AND DOING SOMETHING BARE MINIMUM FOR YOU
             box-shadow: 0 10px 20px rgba(0,0,0,0.1);
             transition: 0.4s;
         }
-        .gallery img:hover { transform: scale(1.05) rotate(-2deg); }
+        .gallery img:Internal storage/Pictures/ Snapchat-232512254.jpg { transform: scale(1.05) rotate(-2deg); }
 
         /* The Invite */
         .invite-box { height: 400px; width: 100%; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; }
