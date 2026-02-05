@@ -2,6 +2,9 @@
 HEYY LOVEEE! TRYNA BE GOOD AND DOING SOMETHING BARE MINIMUM FOR YOU
 <html lang="en">
 <head>
+    <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>For My Queen ❤️</title>
